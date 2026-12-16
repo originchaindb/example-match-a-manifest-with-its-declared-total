@@ -1,0 +1,24 @@
+[
+  [
+    {
+      "container": "Blue",
+      "planned": 2,
+      "found": 2
+    },
+    {
+      "container": "Red",
+      "planned": 8,
+      "found": 8
+    }
+  ],
+  [
+    {
+      "id": "A",
+      "drift": -1
+    },
+    {
+      "id": "B",
+      "drift": 1
+    }
+  ]
+]
