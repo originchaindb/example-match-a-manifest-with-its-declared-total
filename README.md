@@ -1,6 +1,6 @@
 # Match a manifest with its declared total
 
-**Freight documentation** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3906) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#match-a-manifest-with-its-declared-total)
+**Freight documentation** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3906)
 
 **Can a correct total hide two mistakes?** A freight desk checks the total number of parcels in a container. One missing item and one extra item can cancel each other in the summary.
 
